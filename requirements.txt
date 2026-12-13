@@ -1,0 +1,9 @@
+# PDF-only API core. Python 3.11+; Linux and Mac wheels verified separately.
+# No WPS/COS/Word SDK, dev tools, uvicorn extras or personal-environment freeze.
+-c requirements-core.constraints
+fastapi==0.143.1
+uvicorn==0.54.0
+psycopg[binary]==3.3.6
+PyMuPDF==1.28.2
+PyJWT==2.15.1
+python-multipart==0.0.32

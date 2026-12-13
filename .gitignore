@@ -1,0 +1,11 @@
+*.env
+.env.*
+*.dump
+*.sqlite*
+appsettings.Production.json
+__pycache__/
+.venv/
+bin/
+obj/
+node_modules/
+target/

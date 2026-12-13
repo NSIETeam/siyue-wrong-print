@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "policy": "Immutable original 0001-0004 bytes. Historical DB SQL checksums are not recorded.",
+  "files": {
+    "0001_init_core.sql": "381561f20f744094e7d3315aca62bf56e703fb1faa27e17b57aee349bf5cee18",
+    "0002_history_print_active_states.sql": "6bc687e9820d0d4ce9a298beea0e44f24c23b83037f09662a19fa911acbbce9f",
+    "0003_printing_status.sql": "542fa0d991d78488567142e1e627c05d381c397cee597bef78d9833791d4ada5",
+    "0004_answer_log.sql": "d75ff11bf859005045d397016558398efc9aabc91aefbc21fc4d586892c1e9e0",
+    "0005_teacher_campus_identity.sql": "957cf80f62ba05771b30de4a811611e49740b6c4266cf487aaf30301bd977633",
+    "0006_print_queue_snapshots.sql": "3ed2bad6f1802d5fda12d968b36ac6a8b8e831df048d2d6021b2dad7f76bb778",
+    "0007_print_execution_evidence.sql": "5e6c48789f5c0a4180eced85f312525cff8327f691bf09a50c3b40ddac56e8a5",
+    "0008_admin_management.sql": "013a92e1aa6729b15333801559205d5a2e8f6f5047a1c59eea8c9d5883c04f9d",
+    "0009_lesson_materials_roster.sql": "2a6020400e9fc9083675a0503e014d773e2d423aff23dc3d4d0f7937e6083a21",
+    "0010_history_archive.sql": "9d872ddafbc3895219d4285cd9750bed505f3355bcf063a328d2c3f5f3bdee28",
+    "0011_class_lesson_flow.sql": "bfef45a5525dcb9e0e8a245f491d08c410fcb030c0adc3615add36bd3e199ba0",
+    "0012_question_review.sql": "844951ffeda59345b9c984c694f3aaa1142554811d608652ff02d559c129f4db",
+    "0013_session_material_removal.sql": "4a4ecec2fd56b0e2c01d06962a6c2654df61d5785e89b51a4a0322e43f947242"
+  }
+}

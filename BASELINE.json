@@ -1,0 +1,6 @@
+{
+  "module": "print-api",
+  "production_baseline": "af89e9c-review-authority-20261025",
+  "snapshot_date": "2026-12-13",
+  "kind": "audited-source-overlay"
+}
